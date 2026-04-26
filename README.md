@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-# crop-intelligence-system
-A ML based project where we get crop yield prediction and crop suggestions with AI explainability.
-=======
+
 # Crop Intelligence System Using Machine Learning with AI Explainability
 
 This project is a complete machine learning web application that predicts crop yields and recommends optimal crops based on agricultural datasets, built using **Python, Scikit-learn, and Streamlit**. It features a modern, user-friendly interface and includes a free, AI-generated explainability feature using the Hugging Face Inference API.
